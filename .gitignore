@@ -1,0 +1,61 @@
+# Build folders
+build/
+bin/
+obj/
+Debug/
+Release/
+x64/
+Win32/
+.vs/
+
+# Compiled objects and binaries
+*.o
+*.obj
+*.exe
+*.out
+*.app
+*.dll
+*.lib
+*.a
+*.so
+*.dylib
+
+# Visual Studio
+*.user
+*.suo
+*.VC.db
+*.VC.opendb
+*.pdb
+*.ilk
+*.idb
+*.ipch
+*.tlog
+*.lastbuildstate
+*.recipe
+*.log
+*.FileListAbsolute.txt
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# Generated simulation output
+evolution_stats.csv
+*.csv
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Keep docs screenshots
+!docs/
+!docs/*.png
+!docs/*.jpg
+!docs/*.jpeg
+!docs/*.gif
